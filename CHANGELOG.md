@@ -9,6 +9,7 @@
 - The front page now shows the game in action, from your Anki review screen to Camp, battles and Mastery.
 - Added instructions for installation, mobile review credit, offline play, backups and updates.
 - Added quick links to report a bug, download the matching source code and read these patch notes.
+- Added an optional Buy Me a Coffee button to the [player guide](README.md#support-cinderbound).
 
 ## [Alpha 0.1.3](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.3) · 22 December 2026
 

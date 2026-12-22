@@ -96,6 +96,12 @@ Back up your save first. For a GitHub installation, download the new **.ankiaddo
 
 [Open a GitHub issue](https://github.com/ryanburrett/Cinderbound-Releases/issues/new) with your Cinderbound and Anki versions, your Continent and Region, what you did and what happened. For installation problems, include the step that failed and the error message. Crop personal card, deck and profile details out of screenshots.
 
+## Support Cinderbound
+
+If you’re enjoying Cinderbound and would like to support development, you can buy me a coffee.
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=DeltaRyan&button_colour=FFDD00&font_colour=000000&font_family=Poppins&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/DeltaRyan)
+
 ## Source and licence
 
 [Download the Alpha 0.1.3 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.1.3/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
