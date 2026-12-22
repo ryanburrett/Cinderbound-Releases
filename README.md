@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.1.3/cinderbound.ankiaddon">Download Cinderbound for Windows</a></strong> ·
+  <strong><a href="https://ankiweb.net/shared/info/600518460">Get Cinderbound on AnkiWeb</a></strong> · <code>600518460</code> ·
   <a href="#installation">Installation</a> ·
   <a href="CHANGELOG.md">Patch notes</a> ·
   <a href="#report-a-bug">Report a bug</a>
@@ -25,14 +25,16 @@ In **Cinderbound**, your Anki reviews pay for the journey across Vael. Start wit
 
 ## Installation
 
-**Windows · Anki Desktop · 1 GiB of free space**
+**Windows · Anki Desktop 26.11+ · 1 GiB of free space**
 
 The installer is about 5 MiB. The first launch downloads another 649 MiB of game files from GitHub. You can keep studying during the download.
 
-1. [Download cinderbound.ankiaddon](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.1.3/cinderbound.ankiaddon). In Anki, choose **Tools → Add-ons → Install from file** and select the downloaded file.
+1. In Anki, open **Tools → Add-ons → Get Add-ons**. Paste the [AnkiWeb add-on code](https://ankiweb.net/shared/info/600518460) `600518460` and click **OK**.
 2. Restart Anki, open your profile and choose **Download game files** when prompted.
 3. Open **Tools → Cinderbound → Tracked decks**. Select the decks that should earn rewards and save your settings.
 4. Once the files are ready, press **Ctrl+Shift+G** and choose **Begin Journey**.
+
+**Manual installation.** If you prefer GitHub, [download cinderbound.ankiaddon](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.1.3/cinderbound.ankiaddon) and choose **Tools → Add-ons → Install from file** instead of step 1. Use only one installation method.
 
 **Alpha release.** Balance and progression may change, some illustrations are temporary, and future updates may affect saves. [Back up your adventure](#how-do-i-back-up-my-save) before updating.
 
@@ -90,7 +92,9 @@ Each Anki profile has one adventure on this computer. Anki sync does **not** tra
 
 ### How do I update?
 
-Back up your save first. For a GitHub installation, download the new **.ankiaddon** from [Releases](https://github.com/ryanburrett/Cinderbound-Releases/releases) and install it over your existing copy. Restart Anki. Alpha 0.1.3 reuses the game files from Alpha 0.1.1, so verified installations can skip the large download.
+Back up your save first. For an AnkiWeb installation, choose **Tools → Add-ons → Check for Updates** and restart Anki after updating.
+
+For a GitHub installation, download the new **.ankiaddon** from [Releases](https://github.com/ryanburrett/Cinderbound-Releases/releases) and install it over your existing copy. Restart Anki. Alpha 0.1.3 reuses the game files from Alpha 0.1.1, so verified installations can skip the large download.
 
 ## Report a bug
 

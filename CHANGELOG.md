@@ -2,6 +2,12 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## 22 December 2026 · Alpha 0.1.3 on AnkiWeb
+
+[Cinderbound is now on AnkiWeb](https://ankiweb.net/shared/info/600518460) for Anki Desktop 26.11+ on Windows. Open **Tools → Add-ons → Get Add-ons** and enter `600518460`.
+
+Already playing Alpha 0.1.3 from GitHub? You have the same game. Keep your existing installation and follow the [update instructions](README.md#how-do-i-update).
+
 ## 22 December 2026 · New player guide
 
 **Documentation update.** The game is still on Alpha 0.1.3. No download is needed.
