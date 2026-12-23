@@ -2,6 +2,16 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.1.4](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.4) · 23 December 2026
+
+- Added a **3D Camp quality** setting in **Tools → Cinderbound → Settings… → Game** (`Auto`, `High`, `Balanced`, `Low`). `Auto` now defaults to `Balanced` on laptops, integrated GPUs and entry/mid-tier cards, reserving `High` for desktop RTX 3070+ / RX 6800+ GPUs.
+- Improved 3D Camp performance and pacing: frame-driven captures, cached Camp HUD, lighter shadows/shaders/particles, warm biome caching, automatic pause when minimised, and vsync-safe 60 / 45 / 30 FPS adaptive pacing (`Low` holds a clean locked 30 FPS). Software WebGL renderers fall back cleanly to 2D.
+- Added a **Tools → Cinderbound** submenu with **Open Cinderbound (`Ctrl+Shift+G`)** (updates automatically if you change the shortcut) and **Settings…**.
+- Added the game version label to the bottom-left of the Main Menu.
+- Simplified **Reviews per Turn** in **Tools → Cinderbound → Settings… → Study** to `20`, `50 (Standard)` or `100`. Existing custom values snap to the nearest choice.
+- Fixed a download resume soft-lock, forge auto-repeat tempers, `Escape`/`Enter` in the embedded Tracked decks picker, mobile sync `+1 s` rollover credit, Wizard `Stormcaller`/`Prismatic Arc` shield scaling, thorns-triggered `Rage` duration, full-HP respite after Continent clears, pre-revealed Named Drum visits, class-selection weapon/skill tooltip overlap, 3D Venture guide tracking, music partial-init handling, missing-media paint guards and 1,000,000+ attribute formatting.
+- Existing installations keep their saves and reuse verified Alpha 0.1.1 game files (no new media download required).
+
 ## 22 December 2026 · Alpha 0.1.3 on AnkiWeb
 
 [Cinderbound is now on AnkiWeb](https://ankiweb.net/shared/info/600518460) for Anki Desktop 26.11+ on Windows. Open **Tools → Add-ons → Get Add-ons** and enter `600518460`.
