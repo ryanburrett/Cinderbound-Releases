@@ -2,6 +2,12 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.1.8](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.8) · 23 December 2026
+
+- **3D Camp asset optimization (Phase 4):** decimated the 4 environment GLBs (`Landmark_*` protected, −66.9% triangles) and all 5 seated character GLBs (all 61 bones, skins, UVs, and Mastery dye/fitting nodes preserved, −65.1% triangles), and resized all 28 `3600×2040` projection textures to `2400×1360` (−55.6% estimated VRAM).
+- **Smaller download & faster loads:** fresh install drops from **649 MiB → 591 MiB** (**−96.6 MiB** unpacked on disk), cutting cold load **−28.4%** and warm biome swaps **−39.3%** in testing with near-identical visual quality.
+- **Smooth upgrades:** existing Alpha 0.1.7 installations download only **6 of 41 packs (41.8 MiB)**, reuse the 287 unchanged files locally, preserve saves, and automatically clean up the old media folder after verification.
+
 ## [Alpha 0.1.7](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.7) · 23 December 2026
 
 - Added in-game **Report an issue** (Camp Menu & Map Menu, below **Tutorial** / **Return to Camp**) and **Tools → Cinderbound → Report Bug**, opening a shared report dialog that attaches system/game diagnostics automatically and submits directly without needing a GitHub account (with an **Open on GitHub** fallback).
