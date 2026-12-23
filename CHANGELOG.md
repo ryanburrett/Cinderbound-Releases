@@ -2,6 +2,13 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.1.7](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.7) · 23 December 2026
+
+- Added in-game **Report an issue** (Camp Menu & Map Menu, below **Tutorial** / **Return to Camp**) and **Tools → Cinderbound → Report Bug**, opening a shared report dialog that attaches system/game diagnostics automatically and submits directly without needing a GitHub account (with an **Open on GitHub** fallback).
+- Added a hand-painted dark-fantasy beetle icon (`icons_support_v1.png`) for the in-game bug report button.
+- Removed the `TEMP WIP` overlay from Open Horizon arrival screens on **Continents 1–4** (Continents 5–50 and the Continent 50 ending remain marked `TEMP WIP` until dedicated art is added).
+- Updated the media pack set (`alpha-0.1.7`, 41 packs, 649 MiB) for the new icon; existing saves are preserved and Cinderbound prompts before updating game files.
+
 ## [Alpha 0.1.6](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.6) · 23 December 2026
 
 - Added **Changelog** to the **Tools → Cinderbound** menu (right below **Settings…**) so you can open these patch notes directly in your browser.
