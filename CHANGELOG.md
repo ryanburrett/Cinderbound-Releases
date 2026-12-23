@@ -2,6 +2,11 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.1.6](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.6) · 23 December 2026
+
+- Added **Changelog** to the **Tools → Cinderbound** menu (right below **Settings…**) so you can open these patch notes directly in your browser.
+- Existing installations keep their saves and reuse verified Alpha 0.1.1 game files (no new media download required).
+
 ## [Alpha 0.1.5](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.5) · 23 December 2026
 
 - Fixed a Windows **AnkiWeb update error** (`PermissionError: Access is denied` on `user_files`) by closing Cinderbound’s SQLite save handle whenever the add-on is idle and releasing stopped music file handles. Future one-click updates in Anki now work without holding Shift.
