@@ -2,6 +2,12 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.1.5](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.5) · 23 December 2026
+
+- Fixed a Windows **AnkiWeb update error** (`PermissionError: Access is denied` on `user_files`) by closing Cinderbound’s SQLite save handle whenever the add-on is idle and releasing stopped music file handles. Future one-click updates in Anki now work without holding Shift.
+- *Upgrading from Alpha 0.1.1–0.1.4 on Windows?* Hold **Shift** while opening Anki once before running **Tools → Add-ons → Check for Updates**, then restart normally.
+- Existing installations keep their saves and reuse verified Alpha 0.1.1 game files (no new media download required).
+
 ## [Alpha 0.1.4](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.4) · 23 December 2026
 
 - Added a **3D Camp quality** setting in **Tools → Cinderbound → Settings… → Game** (`Auto`, `High`, `Balanced`, `Low`). `Auto` now defaults to `Balanced` on laptops, integrated GPUs and entry/mid-tier cards, reserving `High` for desktop RTX 3070+ / RX 6800+ GPUs.
