@@ -2,6 +2,34 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.3.1](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.1) · 25 December 2026
+
+> **Code-only update (~5.0 MiB):** Media packs are unchanged from **Alpha 0.3.0**. Existing Alpha 0.3.0 players open silently with zero additional media download; fresh installs download the compact `213.19 MiB` WebP media pack set automatically via Snowfall.
+
+### Summary
+- Redesigned **Build at Camp** as a two-column **Blueprint Ledger** with 5-notch progress pips, calm uniform Rank 1–5 roadmaps, `BUILT`/`NEXT` pills, subtle pulsing glow behind major breakpoints, explicit Waystone base odds (`20% Rare+ / 0.5% Legendary`), scrollable Eternal Brazier history defaulting to Next, painted vector indicators, and a single centred `Return to Camp` button.
+- Reworked **Iron Chest** upgrades from oversized slot growth (`12 → 42`) into a practical Camp vault + economy upgrade: each rank now grants **`+3` Vault slots** (`12 → 27`), **`+400` Gold cap** (`8,000 → 10,000`, shown live in the HUD as `/8k → /8.4k → … → /10k`), and **`+2%` Salvage Gold yield** (`+2% → +10%`, additive with Bag salvage traits).
+- Added **live unequip stat previews** when dragging equipped gear over a Party Bag or Iron Chest slot, fixed companion UUIDs showing instead of names in the **History Ledger**, fixed Party & Gear skill icons disappearing during drag/menu/confirm, cleaned up the Map dropdown menu, and made victory pouch & boss Cinders deterministic across reloads.
+
+### Balance & Economy
+- **Iron Chest Rework (`data/camp_structures.json`):**
+  - Vault slots per rank: `+6` (`12 → 42`) → **`+3` (`12 → 15 → 18 → 21 → 24 → 27`)**.
+  - Gold cap per rank: `0` (flat `8,000`) → **`+400` per rank (`8,000 → 8,400 → 8,800 → 9,200 → 9,600 → 10,000`)**, updating the top-bar Gold cap readout, overflow-to-Cinders conversion, and Gold hover breakdown live.
+  - Salvage Gold yield per rank: `0%` → **`+2%` per rank (`+2% / +4% / +6% / +8% / +10%`)**, stacking additively with Party Bag salvage traits across all Camp, Map, Peddler, and Fight salvages.
+
+### UI & Quality of Life
+- **Build at Camp — Blueprint Ledger:** Replaced the flat 5-row list with a two-column Blueprint Ledger featuring 5-notch pips, painted vector ready dots/checkmarks/scroll arrows, calm uniform dark rank cards, `BUILT`/`NEXT` pills, dynamically fitted Cinder + Gold costs, a subtle pulsing glow behind major breakpoint headlines (Hearth 2/5 Tonics, Camp Anvil 1 unlock, Waystone 2/5 Brand slots), scrollable Eternal Brazier history defaulting to the next purchasable rank, and a single centred `Return to Camp` button.
+- **Live Unequip Stat Preview:** Dragging an equipped item over an empty Party Bag or Iron Chest slot (or a compatible replacement in the Party Bag) in individual character inventory and 1–2 character Party & Gear now previews the live stat decrease/change (`After removing` / `After stashing` / `Replacing ...`) before drop, matching 3-character Party & Gear.
+- **Map Dropdown Cleanup:** Removed the redundant `Return to party` entry from the Map dropdown menu (the on-map `Return to party` button still appears automatically whenever you pan away from your party).
+
+### Bug Fixes
+- **History Ledger Companion Names:** Resolved hero and companion UIDs to their display names across Peddler/Battle/Cave/Tavern equip claims and Shrine/Campfire/Tavern rest heals (works retroactively for all existing saves).
+- **Party & Gear Skill Icons:** Kept character skill icons and `Mastery ›` visible when left-clicking/dragging, opening right-click menus, or confirming salvage in 1- and 2-character Party & Gear.
+- **Victory Pouch & Boss Cinder Determinism:** Seeded the `±10%` victory Gold pouch and Elite/Boss Cinder drops from `visit.seed` so reloading a staged fight produces identical rewards.
+
+### Save & Download Notes
+- **Iron Chest Legacy Over-Capacity Safety:** Existing saves holding more than 27 items in an upgraded Iron Chest load cleanly with all items visible and withdrawable/salvageable; new deposits stay blocked until stored count drops below capacity.
+
 ## [Alpha 0.3.0](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.0) · 25 December 2026
 
 ### Summary

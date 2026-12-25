@@ -5,7 +5,7 @@
 <p align="center"><strong>A dark fantasy auto-battler RPG for Anki Desktop</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.0"><img src="https://img.shields.io/badge/Alpha-0.3.0-a64921" alt="Alpha 0.3.0"></a>
+  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.1"><img src="https://img.shields.io/badge/Alpha-0.3.1-a64921" alt="Alpha 0.3.1"></a>
   <img src="https://img.shields.io/badge/Anki_Desktop-Windows-346890" alt="Anki Desktop for Windows">
   <a href="#source-and-licence"><img src="https://img.shields.io/badge/Code-AGPLv3-50664b" alt="Code licensed under AGPLv3"></a>
 </p>
@@ -108,6 +108,6 @@ If you’re enjoying Cinderbound and would like to support development, you can 
 
 ## Source and licence
 
-[Download the Alpha 0.3.0 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.3.0/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
+[Download the Alpha 0.3.0 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.3.1/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
 
 Cinderbound’s original program code is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0-only)**. Third-party components retain their respective licences.
