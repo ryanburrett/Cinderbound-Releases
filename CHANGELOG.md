@@ -2,6 +2,61 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.2.0](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.2.0) · 25 December 2026
+
+### Summary
+- Added **Save History Ledger** (`Camp Menu → History`) with full **Watch Replay** for every battle in your save, player-readable round-by-round logs, and instant hover tooltips showing live item whereabouts and Temper ranks.
+- Expanded the opening experience from **`3` → `7` Welcome Turns** with drip-fed **Welcome Turn Pay** Gold so new players experience Turn Pay immediately before transitioning into Anki study Turns.
+- Upgraded **Break the Seal** for Named Legendaries to **The Sealed Reliquary + Fine Shards**, added **8 Story Acts** and the **Road Ledger**, replaced the full-screen Training Yard with focused **Skill Previews** (`Class Mastery → Preview skill`), added an expandable **What's new** drawer with multi-update catch-up to the Snowfall media updater, and completed a comprehensive UI unification pass across **Trophies**, **Reliquary**, **Party & Gear**, **Make Space / Tonic Discard**, and all **4 pre-fight screens**.
+
+### New Features
+- **Save History Ledger (`Camp Menu → History`):**
+  - Dense, inline-expanding ledger grouped as **Continent 1..X → Region 1..5 / Camp → Encounter #1..N → Fact Sheet** with live search, category filters (`All`, `Battles`, `Decisions`, `Loot / Locks`, `Recruits`, `Camp`), `Oldest / Newest first` toggle, and `Collapse all`.
+  - **Watch Replay** from any historical battle in your save (reconstructing exact units, stats, Mastery, Belt, Tonics, and Continent backdrop without touching your current party), including **Skip to end** → **Replay fight** and **Back to History**.
+  - **Player-readable Round-by-Round Log** inline under every battle, colour-coded by event type (damage, heals, shields, Tonics, skills, statuses) alongside **Open Full Combat Log**.
+  - **0ms instant hover tooltips** on loot chips (showing `Item level` and `★` Masterwork inline; hovering shows live whereabouts such as `Currently equipped on Alden` with current Temper rank & stats, or `No longer owned (shown as looted)` if discarded), Shrine Brands, and Mastery abilities.
+  - Unique colour-coded activity badges for every encounter and Camp action (`BATTLE`, `BOSS`, `TAVERN`, `CAVE`, `CAMPFIRE`, `SHRINE`, `LOCK`, `CROSSING`, `CAMP`, `FORGE`, `REFORGE`, `BUILD`, `ROSTER`, `MASTERY`, `GEAR`, `CHEST`, `SALVAGE`, `RETREAT`, `PEDDLER`, `QUARTER`, `SMITH`, `DISCARD`) and a one-time first-open intro card.
+- **Focused Skill Preview Modal (`Class Mastery → Preview skill`):**
+  - Replaced the full-screen multi-round Training Yard and Round Ledger with a centered, single-cast **Skill Preview** modal over dimmed Class Mastery (with **Replay** and **Close preview**, no filler basic-attack rounds, and a dedicated painted Training Courtyard stage).
+  - Audited and tuned all **45 class skills, passives, and specialisations** so every preview cleanly triggers its signature mechanic in 2–7 beats (including Round 2–3 ramps like `Arcanist`, `Pyromancer`, `Pursuit`, `Inquisitor`, and `Bloodhunter`, visible beats for `Ambush` and `Keen Eye`, 3-dummy `Venomist`, and accurate `2-turn cooldown` labels on Rogue Techniques), and renamed `"Echo"` → **`"Lone foe"`** in Wizard passive comparisons.
+- **Snowfall Media Updater Expandable "What's New" & Catch-Up:**
+  - Upgraded the media updater dialog with a multi-sentence summary, an expandable scrollable **What's new** drawer, a direct **Full Changelog ↗** GitHub link, and automatic offline multi-update catch-up showing every missed release newest-first.
+
+### Balance & Economy
+- **Welcome Turns & Starting Gold (`balance.json`):**
+  - `welcome_turns`: increased from **`3` → `7`** free encounters on new hero creation.
+  - `world.starter_gold`: changed from **`4` Turns (`2,000 G`) upfront → `2` Turns (`1,000 G`) upfront** plus **`6` pre-queued Welcome Turn Pay packets** (`6 × 450 G = 2,700 G`), totaling **`3,700 G`** across the 7 Welcome Turns before transitioning into Anki study Turns on Encounter 8.
+
+### Skills, Combat & Mastery
+- **Pre-fight Cooldown Visibility:** Both delver and enemy skill inspection cards now explicitly display skill cooldowns in plain English (e.g., **`2-turn cooldown`**, **`3-turn cooldown`**) across Normal, Elite, Region Boss, and Continent Boss fights.
+- **Battle Rules Clarity:** Expanded the **Battle rules ?** popover to document **Fallen ally** recovery (**`20%` Max HP** after victory) and **Ash-Fever** (starting **Round `16`**, **`+15%` Attack / `−10%` healing**), and updated `"Bosses"` wording to `"Enemies"`.
+
+### UI & Quality of Life
+- **Unified Pre-Fight Screens (Normal, Elite, Region Boss, Continent Boss):**
+  - Replaced the legacy bottom-left enemy box and 2-line footer wall on Normal and Elite fights with the unified upper-left enemy inspection card (matching delver loadouts with stats, special skill, cooldown, and condition icon).
+  - Moved **Battle rules ?** under the back-row delver, switched **Battle rules ?**, **Swap rows**, and **How to use ?** from heavy riveted plaques to clean standard buttons, aligned **Begin battle** and **Active Tonic effects ?** across all 4 fight types, fixed tooltip z-order above top-left Shrine Brands and buttons, and excluded armed Tonic badge columns from delver hover hitboxes so moving between Tonics never flashes character stats.
+- **Unified Full-Bag Make Space & Tonic Discard:**
+  - Unified **Make space** across post-fight drops, Peddler, Quartermaster, Tavern, Dark Cave, Campfire, Warden's Lock, and Salvage Drums onto the shared centered **`PARTY BAGS X/Y`** overflow → confirmation modal, now allowing players to **discard any carried Tonic** (as well as salvage unlocked gear) to make space for incoming gear, Skeleton Keys, or Wheel items.
+  - Polished overflow/confirmation plaques (warm dark parchment, divider rules, plain-English `"Common Tonic · Unarmed · No payout"` copy), extended 2-click inline confirmation to all Salvage and Tonic Discard actions inside post-fight `Exchange`, replaced the giant `"Kept"` icon flight with a sleek centered parchment receipt plaque, added right-click **Discard Tonic** to 3-character **Party & Gear**, and unified 2-character/Map Bag Tonic discard modals with dimmed backdrops and red-X icons.
+- **Empty-Ring Compare Auto-Preview:** Comparing a Ring in loot rewards or hovering a Ring in Party Bags / Iron Chest now automatically projects stat deltas into the first empty ring slot (for 0-ring, 1-ring, and 2-character parties) without needing an extra hover.
+- **Trophies & Reliquary Redesign:** Redesigned **Camp → Trophies** into a 3-column Trophy pedestal layout with twin **Road Ledger** + **Reliquary** archive cards, and unified **Reliquary** with plain-English discovery records (`First found in Continent X, Region Y` / `Obtained from Elite Enemy`, etc.).
+- **Party & Gear + Camp & Road Polish:** Removed the redundant `×` button from the Camp/Map dropdown menu game-wide, unified gold primary contrast on **Return to Camp** / **Return to Map** / **Continue to Camp** / `←` back buttons, kept **Iron Chest** always open in Party & Gear with right-aligned reserve selectors, aligned stat row order (`Max HP, Attack, Defence, Crit, Dodge, Speed`), added **Stash Wheel Items** to the 3-character Iron Chest header, unified warm recessed `#54493d` empty sockets across all inventories and reward screens, replaced legacy vector `mountains` backdrops on C2+ Camp Anvil / Salvage Drum / Region Clear / Warning / Introduction with painted biome art, bound `Escape` → Camp on Camp Anvil / Structures / Warning, replaced `"TURN SPENT"` eyebrows with thematic headers, centred Tavern Dice progress pips, warmed empty Shrine Brand diamonds on the Map, removed redundant `"Rings"` labels, and replaced internal `"node"` / `"nodes"` copy with **`"encounter"` / `"encounters"`** game-wide.
+
+### Narrative & Presentation
+- **Break the Seal — The Sealed Reliquary + Fine Shards:** Upgraded the Named Legendary reveal to a 396-frame (`60 FPS`) baked Reliquary Vault plate with molten cracks, 45 Fine Shards, damped post-shatter recoil, and warm copper-gold embers; Named battle victories now wait on the victory banner until **Continue** (or **Skip replay**) before playing **Break the Seal**.
+- **Open Horizon Acts & Road Ledger:** Added **8 Story Acts** (`ACT I · The First Entry` through `ACT VIII · The Empty Column`) to Continent Arrival cards, 7 milestone passages (`C5, C10, C17, C25, C33, C41, C45`), and a clickable Roman-numeral `I`–`VIII` (`C1–50`) progress bar + Region 5 boss epitaph bar in **Trophies → Road Ledger**.
+
+### Bug Fixes
+- Fixed the Camp background disappearing when opening the top-left Camp Menu dropdown over **Party & Gear**.
+- Hid the inert `"Click to skip"` label during Named Cave Lockbox key turns.
+- Registered `icons_support_v1` (`report_bug`) in `ui_icons_v1.json`.
+- Fixed 2-character empty equipment slot borders rendering cooler/darker than 3-character slots.
+- Fixed 2D Camp campfire placement on **Blighted Grasslands** (C2+), **Iron Hills** (C3+), and **Sunken Moor** (C4+): shifted the firepit anchor `−22 px` (`(600, 447) → (600, 425)`) so flames sit cleanly inside the stone firepit bowl.
+
+### Save & Download Notes
+- **Media:** Includes updated media packs (`alpha-0.2.0`, 41 packs, **605.0 MiB** fresh). Existing Alpha 0.1.8 installations download only **2 of 41 packs (`59.6 MiB`)** and reuse 39 unchanged packs locally.
+- **Saves:** 100% compatible with existing Alpha 0.1.8 saves. Historical battles already stored in your save are immediately playable via **Watch Replay** in **Camp Menu → History**.
+
 ## [Alpha 0.1.8](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.8) · 23 December 2026
 
 - **3D Camp asset optimization (Phase 4):** decimated the 4 environment GLBs (`Landmark_*` protected, −66.9% triangles) and all 5 seated character GLBs (all 61 bones, skins, UVs, and Mastery dye/fitting nodes preserved, −65.1% triangles), and resized all 28 `3600×2040` projection textures to `2400×1360` (−55.6% estimated VRAM).

@@ -5,7 +5,7 @@
 <p align="center"><strong>A dark fantasy auto-battler RPG for Anki Desktop</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.1.8"><img src="https://img.shields.io/badge/Alpha-0.1.8-a64921" alt="Alpha 0.1.8"></a>
+  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.2.0"><img src="https://img.shields.io/badge/Alpha-0.2.0-a64921" alt="Alpha 0.2.0"></a>
   <img src="https://img.shields.io/badge/Anki_Desktop-Windows-346890" alt="Anki Desktop for Windows">
   <a href="#source-and-licence"><img src="https://img.shields.io/badge/Code-AGPLv3-50664b" alt="Code licensed under AGPLv3"></a>
 </p>
@@ -19,7 +19,7 @@
 
 At the first milepost, a clerk asks how to spell your name. He’s already filled in what you owe.
 
-In **Cinderbound**, your Anki reviews pay for the journey across Vael. Start with three Turns and 2,000 Gold. At the default pace, every **50 eligible reviews** earns another Turn. Spend one to travel to the next location, or save your Turns for the end of a study session.
+In **Cinderbound**, your Anki reviews pay for the journey across Vael. Start with **7 Welcome Turns** (1,000 Gold upfront plus six 450 Gold Turn Pay packets). At the default pace, every **50 eligible reviews** earns another Turn. Spend one to travel to the next location, or save your Turns for the end of a study session.
 
 ![Two travellers beside the fire at their Snowfields Camp](screenshots/alpha-0.1.2/camp.jpg)
 
@@ -27,14 +27,14 @@ In **Cinderbound**, your Anki reviews pay for the journey across Vael. Start wit
 
 **Windows · Anki Desktop 26.11+ · 1 GiB of free space**
 
-The installer is about 5 MiB. The first launch downloads another 591 MiB of game files from GitHub. You can keep studying during the download.
+The installer is about 5 MiB. The first launch downloads another 605 MiB of game files from GitHub. You can keep studying during the download.
 
 1. In Anki, open **Tools → Add-ons → Get Add-ons**. Paste the [AnkiWeb add-on code](https://ankiweb.net/shared/info/600518460) `600518460` and click **OK**.
 2. Restart Anki, open your profile and choose **Download game files** when prompted.
 3. Open **Tools → Cinderbound → Settings… → Tracked decks**. Select the decks that should earn rewards and save your settings.
 4. Once the files are ready, press **Ctrl+Shift+G** or choose **Tools → Cinderbound → Open Cinderbound → Begin Journey**.
 
-**Manual installation.** If you prefer GitHub, [download cinderbound.ankiaddon](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.1.8/cinderbound.ankiaddon) and choose **Tools → Add-ons → Install from file** instead of step 1. Use only one installation method.
+**Manual installation.** If you prefer GitHub, [download cinderbound.ankiaddon](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.2.0/cinderbound.ankiaddon) and choose **Tools → Add-ons → Install from file** instead of step 1. Use only one installation method.
 
 **Alpha release.** Balance and progression may change, some illustrations are temporary, and future updates may affect saves. [Back up your adventure](#how-do-i-back-up-my-save) before updating.
 
@@ -55,18 +55,18 @@ Your first fight is solo. Rescue a companion for free in the Cave that follows. 
 
 **Choose your route.** Rest and search the packs at an abandoned campfire, solve a Warden’s lock for Tonics, or try your luck at the Tavern dice table. Returning to Camp between encounters is free.
 
-**Prepare for automatic combat.** Inspect enemy skills, pick your front row and assign Tonics before the fight. Watch at 1×, 2× or 4×, or skip to the result. Revisit **Last fight → Battle Stats** at Camp to see what happened.
+**Prepare for automatic combat.** Inspect enemy skills and cooldowns, pick your front row and assign Tonics before the fight. Watch at 1×, 2× or 4×, or skip to the result. Open **Camp Menu → History** to browse every encounter in your save and **Watch Replay** for any past battle.
 
 <p align="center">
   <a href="screenshots/alpha-0.1.2/battle.jpg"><img src="screenshots/alpha-0.1.2/battle.jpg" width="49%" alt="A Fighter uses Iron Bulwark during automatic combat"></a>
-  <a href="screenshots/alpha-0.1.2/mastery.jpg"><img src="screenshots/alpha-0.1.2/mastery.jpg" width="49%" alt="Rogue Mastery comparing Viper Strike and Deep Dose"></a>
+  <a href="screenshots/alpha-0.2.0/mastery.jpg"><img src="screenshots/alpha-0.2.0/mastery.jpg" width="49%" alt="Rogue Mastery comparing Viper Strike and Quick Cut with Preview skill"></a>
 </p>
 
-**Build your hero.** Play a Fighter, Rogue, Ranger, Wizard or Cleric. Each class has three specialisations. Try skills in the Training Yard after 50 eligible reviews and choose your first specialisation at 500. Spending Turns never reduces Mastery. Companions gain experience by travelling with you.
+**Build your hero.** Play a Fighter, Rogue, Ranger, Wizard or Cleric. Each class has three specialisations. Preview skills directly from Class Mastery after 50 eligible reviews and choose your first specialisation at 500. Spending Turns never reduces Mastery. Companions gain experience by travelling with you.
 
-**Face 50 Continent Bosses.** Each Continent spans five Regions. Along the way, look for 12 Named Legendaries with unique effects. Reforge a favourite at the Anvil to keep it useful as you travel.
+**Face 50 Continent Bosses.** Each Continent spans five Regions across 8 Story Acts. Along the way, look for 12 Named Legendaries with unique effects. Reforge a favourite at the Anvil to keep it useful as you travel.
 
-![The Mire-King’s Shroud, a Named Legendary with the Buried Twice effect](screenshots/alpha-0.1.2/named_reveal.jpg)
+![The Mire-King’s Shroud, a Named Legendary with the Buried Twice effect](screenshots/alpha-0.2.0/named_reveal.jpg)
 
 ## Frequently asked questions
 
@@ -94,7 +94,7 @@ Each Anki profile has one adventure on this computer. Anki sync does **not** tra
 
 Back up your save first. For an AnkiWeb installation, choose **Tools → Add-ons → Check for Updates** and restart Anki after updating. *(Upgrading on Windows from Alpha 0.1.1–0.1.4? Hold **Shift** while opening Anki once before updating — Alpha 0.1.5 fixes this permanently for future updates.)*
 
-For a GitHub installation, download the new **.ankiaddon** from [Releases](https://github.com/ryanburrett/Cinderbound-Releases/releases) and install it over your existing copy. Restart Anki. Alpha 0.1.8 includes optimized 3D Camp game files (591 MiB fresh; 41.8 MiB delta from Alpha 0.1.7). Cinderbound prompts before updating them, preserves your existing save, and cleans up superseded files automatically.
+For a GitHub installation, download the new **.ankiaddon** from [Releases](https://github.com/ryanburrett/Cinderbound-Releases/releases) and install it over your existing copy. Restart Anki. Alpha 0.2.0 includes updated game files (605 MiB fresh; 59.6 MiB delta from Alpha 0.1.8). Cinderbound prompts before updating them, preserves your existing save, and cleans up superseded files automatically.
 
 ## Report a bug
 
@@ -108,6 +108,6 @@ If you’re enjoying Cinderbound and would like to support development, you can 
 
 ## Source and licence
 
-[Download the Alpha 0.1.8 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.1.8/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
+[Download the Alpha 0.2.0 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.2.0/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
 
 Cinderbound’s original program code is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0-only)**. Third-party components retain their respective licences.
