@@ -5,7 +5,7 @@
 <p align="center"><strong>A dark fantasy auto-battler RPG for Anki Desktop</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.2.0"><img src="https://img.shields.io/badge/Alpha-0.2.0-a64921" alt="Alpha 0.2.0"></a>
+  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.0"><img src="https://img.shields.io/badge/Alpha-0.3.0-a64921" alt="Alpha 0.3.0"></a>
   <img src="https://img.shields.io/badge/Anki_Desktop-Windows-346890" alt="Anki Desktop for Windows">
   <a href="#source-and-licence"><img src="https://img.shields.io/badge/Code-AGPLv3-50664b" alt="Code licensed under AGPLv3"></a>
 </p>
@@ -27,7 +27,7 @@ In **Cinderbound**, your Anki reviews pay for the journey across Vael. Start wit
 
 **Windows · Anki Desktop 26.11+ · 1 GiB of free space**
 
-The installer is about 5 MiB. The first launch downloads another 605 MiB of game files from GitHub. You can keep studying during the download.
+The installer is about 5 MiB. The first launch downloads another 213 MiB of game files from GitHub (down from 605 MiB in Alpha 0.2.0). You can keep studying during the download.
 
 1. In Anki, open **Tools → Add-ons → Get Add-ons**. Paste the [AnkiWeb add-on code](https://ankiweb.net/shared/info/600518460) `600518460` and click **OK**.
 2. Restart Anki, open your profile and choose **Download game files** when prompted.
@@ -94,7 +94,7 @@ Each Anki profile has one adventure on this computer. Anki sync does **not** tra
 
 Back up your save first. For an AnkiWeb installation, choose **Tools → Add-ons → Check for Updates** and restart Anki after updating. *(Upgrading on Windows from Alpha 0.1.1–0.1.4? Hold **Shift** while opening Anki once before updating — Alpha 0.1.5 fixes this permanently for future updates.)*
 
-For a GitHub installation, download the new **.ankiaddon** from [Releases](https://github.com/ryanburrett/Cinderbound-Releases/releases) and install it over your existing copy. Restart Anki. Alpha 0.2.0 includes updated game files (605 MiB fresh; 59.6 MiB delta from Alpha 0.1.8). Cinderbound prompts before updating them, preserves your existing save, and cleans up superseded files automatically.
+For a GitHub installation, download the new **.ankiaddon** from [Releases](https://github.com/ryanburrett/Cinderbound-Releases/releases) and install it over your existing copy. Restart Anki. Alpha 0.3.0 includes updated WebP game files (213 MiB fresh; 122 MiB one-time delta from Alpha 0.2.0 that frees ~407 MiB on disk). Cinderbound prompts before updating them, preserves your existing save, and cleans up superseded files automatically.
 
 ## Report a bug
 
@@ -108,6 +108,6 @@ If you’re enjoying Cinderbound and would like to support development, you can 
 
 ## Source and licence
 
-[Download the Alpha 0.2.0 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.2.0/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
+[Download the Alpha 0.3.0 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.3.0/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
 
 Cinderbound’s original program code is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0-only)**. Third-party components retain their respective licences.

@@ -2,6 +2,42 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.3.0](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.0) · 25 December 2026
+
+### Summary
+- Converted **257 2D art & Continent Boss PNGs to WebP (`q=85`)**, cutting `489.90 MiB → 82.75 MiB` (**saved `407.15 MiB` / `−83.1%`**) and shrinking the fresh media download from **`605.05 MiB` → `213.19 MiB`** (`122.11 MiB` one-time delta from Alpha 0.2.0 that frees `~407 MiB` on disk).
+- Unified **gear-change flows & design language** across Camp Party & Gear (both 2-character and 3-character reserve views), Fight Rewards (1-click equip when Bag has room + unified Make Space), Merchant Compare, and Forge.
+- Reduced Blacksmith Tempering power from **`+2` → `+1` effective Item Level per rank** (`+5` max = `+5` IL / `+9.3%`, down from `+10` IL / `+19.5%`) and added **smart decimal precision** across Forge previews (`< 10.0` at 2dp) and gear comparisons (dynamic 1dp → 2dp).
+- Added **±10% variance** to battle victory Gold (`170` → `153–187 Gold`), golden coin-arc animations and gilded toasts for both **Victory Gold** and **Study Turn Pay**, chronological Gold hover breakdown, and the **`/8k`** Gold cap indicator in the top HUD.
+- Added **Furnace Attendant** (`Hot Iron Gift`, **`2-turn cooldown`**, `165%` next basic on living ally) to **Continent 2+ Elite** packs (`Brute + Furnace Attendant`, `Stalker + Furnace Attendant`).
+
+### New Features
+- **New C2+ Elite Enemy — Furnace Attendant:**
+  - Added **Furnace Attendant** (Hexer stat chassis, **`2-turn cooldown`**) to curated **Continent 2+ Elite** encounters (`Brute + Furnace Attendant` and `Stalker + Furnace Attendant`; Continent 1 onboarding is untouched).
+  - Special — **Hot Iron Gift (`2-turn cooldown`):** Charges a living ally (or itself if alone) so their next basic attack deals **`165%`** damage (consumed on attempt, even on dodge; expires after 2 actions; no stacking; zero new debuffs). Defeating the charged foe before they strike denies the blow.
+  - Added per-archetype enemy cooldown display on pre-fight inspection cards (`2-turn cooldown` on Furnace Attendant), a molten-orange aura on the charged ally, and a forged-anvil status badge in battle and History replays. *(Currently uses temporary biome Hexer art with a warm ember glow until dedicated Furnace Attendant artwork is added.)*
+
+### Balance & Economy
+- **Battle Victory Gold:** Added `±10%` variance (`world.gold_pouch_variance`: `0` → `0.1`), varying each fight's victory pouch between **`153–187 Gold`** around the `170 Gold` baseline.
+- **Blacksmith Tempering:** Reduced `loot.upgrade_levels`: **`2` → `1`** effective Item Level per Temper rank (`+1` to `+5` now grants `+1` to `+5` effective IL / `+1.8%` to `+9.3%`, matching one rarity tier instead of an entire Continent).
+
+### UI & Quality of Life
+- **Victory & Study Gold Animations:** Added rising golden coin motes arcing from centre-screen into the top-bar Gold icon with an arrival ring burst and high-contrast gilded toast (`3.2 s`, up from `2.2 s`) for both **Victory Gold** (`+XXX Gold · Victory`) on battle rewards and **Study Turn Pay** (`+XXX Gold · From studying`) on encounter completion.
+- **Chronological Gold Hover Panel & `/8k` Cap:** Displayed **`/8k`** beside the Gold counter in the top HUD (lighting gold at the `8,000` cap) and reordered the Gold hover breakdown chronologically (`Last battle victory` → `From studying` → `Available now: X / 8,000 Gold`, followed by `Next encounter: +XXX Gold from studying when completed.`).
+- **Dynamic Decimal Precision:** Equipment and Party & Gear comparisons stay at clean **1 decimal place** by default and automatically expand to **2 decimal places** only when 1 decimal place would round equal despite a real underlying stat difference (Max HP comparisons stay at 1 decimal place). Forge Temper previews show **2 decimal places consistently for stats under `10.0`** (preventing `3.4 → 3.5` then `3.47 → 3.53` jumps across consecutive ranks) and stay at **1 decimal place** for stats `>= 10.0`.
+- **Unified Gear-Change Flow:**
+  - **Fight Rewards:** Clicking an occupied slot in Fight Compare now equips in **1 click** when your Bag has free space (matching Dark Cave, Salvage Drum, and Dice rewards) and opens the unified **Make space** modal when full, while clicking the reward item art still opens multi-step `Exchange` swaps.
+  - **Camp Party & Gear:** Aligned both 2-character and 3-character Camp layouts — both now support full-Bag worn → Iron Chest transfers and worn-gear salvage, right-clicking Tonics in the Iron Chest to withdraw or discard, same-character ring ↔ ring swaps, gutter-snapped zero-flicker drag across Iron Chest / Party Bags / Rings, clean `Active` / `Passive` skill labels with steady Mastery unlock spark, Gold → Paper + checkmark slot highlights, Masterwork corner stars, movable/openable Salvage Drums, consistent right-click menus, and `Left`/`Right party Bag` tooltip labels.
+  - **Merchant Compare & Forge Ring Labels:** Merchant Compare now recognizes carried Tonics when checking Bag space (`Make space` instead of a false `Bag full`), removes stray trailing ellipses from `Buy` / `Buy for Bag` / `Make space` / `Buy & equip` buttons, returns directly to the Merchant when cancelling a Compare purchase, and both Merchant Compare and Forge now use worn ring names / `(left)` / `(right)` labels instead of internal `Ring 1` / `Ring 2` IDs.
+
+### Bug Fixes
+- **Skeleton Key / Wheel Item Pick Receipt:** Fixed a bug on ungraded rewards (`SkeletonKey`, `WheelItem`, `GoldReward`) that left the purchase/pickup receipt plaque blank instead of showing the icon and item name.
+- **Snowfall Updater Flavour Text Overlap:** Fixed the `What's new` / `Full Changelog` button row overlapping the rotating flavour text while an update is downloading, paused, or ready.
+
+### Save & Download Notes
+- **Download size (WebP media pass):** Fresh download drops from **`605.05 MiB` → `213.19 MiB`** (41 packs). Existing Alpha 0.2.0 installations download a one-time **`122.11 MiB`** WebP delta (32 packs) and free `~407 MiB` on disk automatically.
+- **Saves:** 100% compatible with existing Alpha 0.2.0 saves. Existing tempered gear keeps its exact Temper rank (`+1` to `+5`) and salvage refund, and its effective Item Level recalculates smoothly on load under the new `+1` IL/rank rule. Historical **Watch Replay** entries in **Camp Menu → History** remain unaffected.
+
 ## [Alpha 0.2.0](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.2.0) · 25 December 2026
 
 ### Summary
