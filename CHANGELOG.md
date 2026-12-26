@@ -2,6 +2,19 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.3.2](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.2) · 26 December 2026
+
+> **Code-only update (~5.0 MiB):** Media packs are unchanged from **Alpha 0.3.0**. Existing Alpha 0.3.0 / 0.3.1 players open silently with zero additional media download; fresh installs download the compact `213.19 MiB` WebP media pack set automatically via Snowfall.
+
+### Summary
+- Removed the optional contact field from the in-game **Report an Issue** dialog and the bug-report relay so player contact details are never posted to public GitHub issues.
+
+### Bug Fixes
+- **In-game Bug Report Privacy:** Removed the optional Contact (email/Discord/Reddit) field from the in-game **Report an Issue** dialog, pre-filled GitHub issue links, and the bug-report relay (which also ignores legacy contact fields from older builds), and added a clear notice in the dialog that submitted reports are posted as public GitHub issues.
+
+### Save & Download Notes
+- **Saves & Media:** Fully compatible with all existing Alpha 0.3.0 and Alpha 0.3.1 saves; zero media downloads required when updating from Alpha 0.3.0 or 0.3.1.
+
 ## [Alpha 0.3.1](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.1) · 25 December 2026
 
 > **Code-only update (~5.0 MiB):** Media packs are unchanged from **Alpha 0.3.0**. Existing Alpha 0.3.0 players open silently with zero additional media download; fresh installs download the compact `213.19 MiB` WebP media pack set automatically via Snowfall.

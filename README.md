@@ -5,7 +5,7 @@
 <p align="center"><strong>A dark fantasy auto-battler RPG for Anki Desktop</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.1"><img src="https://img.shields.io/badge/Alpha-0.3.1-a64921" alt="Alpha 0.3.1"></a>
+  <a href="https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.2"><img src="https://img.shields.io/badge/Alpha-0.3.2-a64921" alt="Alpha 0.3.2"></a>
   <img src="https://img.shields.io/badge/Anki_Desktop-Windows-346890" alt="Anki Desktop for Windows">
   <a href="#source-and-licence"><img src="https://img.shields.io/badge/Code-AGPLv3-50664b" alt="Code licensed under AGPLv3"></a>
 </p>
@@ -34,7 +34,7 @@ The installer is about 5 MiB. The first launch downloads another 213 MiB of game
 3. Open **Tools → Cinderbound → Settings… → Tracked decks**. Select the decks that should earn rewards and save your settings.
 4. Once the files are ready, press **Ctrl+Shift+G** or choose **Tools → Cinderbound → Open Cinderbound → Begin Journey**.
 
-**Manual installation.** If you prefer GitHub, [download cinderbound.ankiaddon](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.2.0/cinderbound.ankiaddon) and choose **Tools → Add-ons → Install from file** instead of step 1. Use only one installation method.
+**Manual installation.** If you prefer GitHub, [download cinderbound.ankiaddon](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.3.2/cinderbound.ankiaddon) and choose **Tools → Add-ons → Install from file** instead of step 1. Use only one installation method.
 
 **Alpha release.** Balance and progression may change, some illustrations are temporary, and future updates may affect saves. [Back up your adventure](#how-do-i-back-up-my-save) before updating.
 
@@ -108,6 +108,6 @@ If you’re enjoying Cinderbound and would like to support development, you can 
 
 ## Source and licence
 
-[Download the Alpha 0.3.0 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.3.1/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
+[Download the Alpha 0.3.2 source archive](https://github.com/ryanburrett/Cinderbound-Releases/releases/download/alpha-0.3.2/cinderbound-source.zip) to inspect or rebuild the add-on. The archive includes the editable game files, build instructions and third-party notices.
 
 Cinderbound’s original program code is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0-only)**. Third-party components retain their respective licences.
