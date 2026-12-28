@@ -2,6 +2,31 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.4.2](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.4.2) · 28 December 2026
+
+> **Code-only update (~5.8 MiB):** Media packs are unchanged from **Alpha 0.4.0** (`457.95 MiB` fresh / `0` media downloads for Alpha 0.4.0 and 0.4.1 players). Automatic save backup and upgrade from schema 12 → 13 on first launch — no manual steps needed.
+
+### Summary
+- Keep the opening map after defeat, prevent flashes at the Dice table and return to the Tavern entrance after claiming a Drum won at Dice. Also improves save recovery, bug reports and Anki menu handling.
+
+### UI & Quality of Life
+- On reward cards, hovering over **Equip** used to show a pop-up repeating the item and character names. The pop-up is gone. Click **Equip** to fill an empty slot immediately, or use **Compare** to choose a slot.
+
+### Bug Fixes
+- **Continent 1, Region 1.** After a defeat, the first stop used to expand from one lane to three and the second could turn into a fork. Both now keep one lane. Once you clear the solo fight, your party fights a normal Battle there on retries. After the free Rescue, the second stop uses ordinary Cave rewards and chances. Unfinished introductions and later paths stay in place. Existing forks on saved maps stay open. New maps count the second stop toward the limit of three Caves so a defeat never has to move another stop. `route.wipe` applies `map_events.json`’s `retry_node` only to completed events in their saved lanes (`combat_intro → combat`, `cave_rescue → cave`).
+- **3D Dice.** Starting a throw could briefly show Camp or a patchwork of dark squares. The last complete view of the table now stays visible while the next frame loads. `scene_3d/index.html` hides inactive canvases and `CampSurface.retain_frame` rejects gaps in captured Dice frames.
+- **Salvage Drum.** Claiming a Drum prize after three Dice wins used to reopen the table. You now return to the Tavern entrance. You can still select the table to review your final roll. A Drum bought at the counter still returns you to the counter. `Tavern.leave_for` clears the table selection when the Drum opens.
+- Taking a Tonic from a Drum over a saved lock keeps the puzzle available.
+- A pending shop purchase retains its stock and price if future offers change. An empty counter can be closed and outstanding legacy Tavern wagers still settle once.
+- Recheck Camp and Tavern preparation after a screen change during 3D startup or a window restore. Keep the saved Dice throw when minimized and close a late renderer if the profile closed during startup.
+- Both Report Bug in Anki Tools and Report an issue in Camp wait for an active submission before closing, keeping the window responsive and preventing premature worker deletion.
+- Only Settings opens preferences from the Cinderbound submenu. The submenu itself no longer invokes preferences.
+
+### Save & Download Notes
+- **Automatic save upgrade (schema 12 → 13):** Opening your profile automatically backs up and upgrades your save in place. Pending reward targets, Tavern wagers, stock, Shrine decisions, puzzle progress and choices under an open Drum carry over. Only a downgrade to an incompatible build requires the earlier copy, which excludes progress made after upgrading.
+- Startup repairs preserve staged bosses, lockbox rolls, bounty proof and valid party choices.
+- Existing campaigns keep their history. The new Camp receipt counter starts at zero on older saves and continues across reloads. A stale copy cannot rewind the counter after another window saves a Camp action or replace a new adventure after a reset.
+
 ## [Alpha 0.4.1](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.4.1) · 28 December 2026
 
 > **Code-only update (~5.8 MiB):** Media packs are unchanged from **Alpha 0.4.0** (`457.95 MiB` fresh / `0` media downloads for Alpha 0.4.0 players). Players upgrading from Alpha 0.3.2 automatically receive this updated Snowfall launcher before downloading Alpha 0.4.0’s media packs.
