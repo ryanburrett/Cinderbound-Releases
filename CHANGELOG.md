@@ -2,6 +2,58 @@
 
 [Back to Cinderbound](README.md) · [Download a release](https://github.com/ryanburrett/Cinderbound-Releases/releases)
 
+## [Alpha 0.4.1](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.4.1) · 28 December 2026
+
+> **Code-only update (~5.8 MiB):** Media packs are unchanged from **Alpha 0.4.0** (`457.95 MiB` fresh / `0` media downloads for Alpha 0.4.0 players). Players upgrading from Alpha 0.3.2 automatically receive this updated Snowfall launcher before downloading Alpha 0.4.0’s media packs.
+
+### Summary
+- Kept the Snowfall updater’s **What’s new** dropdown visible cleanly above the flavour text across all update stages and fixed missing chevron glyphs and star-bullet list formatting in the launcher drawer.
+
+### UI & Quality of Life
+- **Snowfall Updater Layout:** Kept the **What’s new** dropdown visible above the flavour text across every update stage (offer, downloading, verifying, pausing, paused, ready, and error), removing the brief flavour-text flash during verification. Expanding the dropdown hides the flavour text and displays the patch notes cleanly above the action buttons.
+- **Snowfall Icons & Formatting:** Replaced missing-glyph chevron characters on the **What’s new** toggle with bundled-font triangles (`▼` / `▲`) and added `* ` bullet list parsing in the launcher drawer.
+
+### Save & Download Notes
+- **Code-only update (no action needed):** Reuses Alpha 0.4.0’s 41 media packs with **0** extra media downloads for Alpha 0.4.0 players; existing saves are backed up and upgraded automatically.
+
+## [Alpha 0.4.0](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.4.0) · 27 December 2026
+
+> **Major art & feature update (`457.95 MiB` fresh media across 41 packs; unchanged packs reused locally on upgrade):** Automatic save backup and upgrade from schema 11 → 12 on first launch — no manual steps needed.
+
+### Summary
+- Updated **118 combat animation sets**, illustrated **Continent 5–50 arrivals**, added **interactive 3D Taverns** with Dice and Warden bounties, expanded ordinary equipment to **138 designs** with **Guard & Assault specialist rings**, introduced **Painted Light reward cards**, **Lodge Mantle trophy reveals**, **Wheel of Binding** & **salvage confirmation** polish, and fixed a 3D Camp specialization checkerboard glitch.
+
+### New Features
+- **Equipment Art & Naming Pass:** Ordinary equipment illustrations `55 → 138` (each of ten weapon and armour families now has `1 / 2 / 3 / 3 / 3` looks by ascending rarity; rings have `1 / 2 / 5 / 5 / 5`). Ten Named weapons and armour pieces have new illustrations for new copies. Renamed 36 higher-grade weapon and armour designs that shared their Common name, and added individual stories to all 105 ordinary Rare+ appearances.
+- **118 Combat Animation Sets:** Updated heroes, companions, road enemies, bounty targets, and Gate bosses through Continent 50 (at least 12 drawings per set, plus skill/transformation poses). Fixed colour shifts between idle and attack for all five base classes and weapon/shield alignment through contact.
+- **Continent 5–50 Arrival Paintings:** Individual paintings on arrival and in the Road Ledger.
+- **Interactive 3D Taverns & Warden Bounties:** Two entrances per landscape, four keepers, and four Dice opponents; room-matched 3D Dice tables with contact shadows; lift notices off the 3D board or watch Dice roll on the wooden table (2D views remain available). Take Rell’s free Warden bounty, loot the **Head of Rell** (`0 → 1` Bag slot, storable indefinitely in the Iron Chest), and redeem it at a later Tavern for **`0 → 300 Gold`** once.
+- **Road Travellers:** Ordinary and Elite encounters mix local fighters with four new travellers (Last fight and battle log keep recorded appearances).
+
+### Balance & Economy
+- **Specialist Rings (Rare+):** New ordinary Rare, Very Rare, and Legendary rings share a pool for both hands — **Standard `100% → 60%`** (Attack `2`, Defence `0`, Crit `1%`), **Guard `0% → 20%`** (Attack `2 → 1.8`, Defence `0 → 0.5` with ±4% roll, Crit `1%`), **Assault `0% → 20%`** (Attack `2 → 2.1`, Defence `0`, Crit `1% → 0%`).
+- **Reserve Companion Recovery:** Reserve companions recover **`50% → 10%` of missing HP** per completed stop (Region clears still restore full HP; hover a reserve portrait to preview the next gain).
+- **Whole-Gold Tavern Beds:** Tavern rest prices now round up to whole Gold — Hearth ranks 1, 3, and 5 change from **`318.5 → 319`**, **`305.5 → 306`**, and **`292.5 → 293 Gold`** (ranks 0, 2, and 4 stay 325, 312, and 299 Gold).
+- **General Salvage Drum Trophies:** Winning a trophy from a general Salvage Drum now awards **`1 trophy + 1 regular item → 1 trophy only`** at the same `0.1%` odds (`0.5%` Boss trophy odds stay additional to the Boss reward choice).
+
+### Skills, Combat & Mastery
+- **Furnace Attendant Art:** Dedicated Furnace Attendant appearance in every landscape with separate gestures for basic attacks and Hot Iron Gift (abilities and stats unchanged).
+
+### UI & Quality of Life
+- **Painted Light Reward Cards:** Narrower pressed-leather cards with escalating rarity cues (green Uncommon edge, blue Rare flame pulse, violet Very Rare trace, full gold Legendary flourish).
+- **Wheel of Binding & Owned Salvage Confirmation:** Painted rim and numbered slices matching the list after banishment, separate controls preventing accidental double-click spends/spins, and Seal/Coin warnings when every copy shares the same Brand and grade. Salvage confirmation now shows exact wearer/slot or storage position, rarity, level, Temper, Masterwork, traits, and payout, opening clear of the last click.
+- **Lodge Mantle & Tavern Flow:** Dedicated Lodge Mantle animations for all three trophies (automatic fade, Continue after 7.8 s); painted battle formation staging area; 400 ms Tavern service crossfades and persistent hire confirmations.
+
+### Bug Fixes
+- **3D Camp Specialization Checkerboard Fix:** Kept the offscreen 3D WebEngine surface continuously live across Camp reconfigurations (specialization or party swaps) instead of hiding and re-showing it mid-frame.
+- **Companion Gear HP & Camp Shortfalls:** Changing gear preserves each companion’s percentage of Max HP; Camp upgrades show both Gold and Cinder shortfalls (even below 1).
+- **History, Caves & Stacked Tonics:** Fixed post-swap item identity in pickups/History, Battle History companion/Tonic names, Shrine History Cinders & crit descriptions, combined stacked Battlefield Tonic readouts, and Cave Lockbox/Key slot messaging.
+- **Gate Replays, Tavern Lifecycle & Turn Pay:** Fixed Gate back-row skill effects and missing-target replay resilience; released both 3D Tavern renderers on departure and stopped capturing after the last valid pose; fixed skipping battle replays showing stale HP/survivors; labelled welcome and study payments consistently as **Turn Pay**; fixed painted Camp bottom fill and Sunken Moor tent placement.
+
+### Save & Download Notes
+- **Automatic save upgrade (no action needed):** On first launch, Cinderbound automatically backs up your existing save (`.sqlite3.bak`) and upgrades it from schema 11 → 12. Existing equipment, Drum prizes (including older saves with both a trophy and an item), and pending rewards keep their original looks and stats. Earlier versions of Cinderbound cannot open upgraded saves.
+- **Updated media packs:** The in-game updater downloads the new artwork and 3D Camp packs automatically (`457.95 MiB` fresh; unchanged packs are reused locally on upgrade).
+
 ## [Alpha 0.3.2](https://github.com/ryanburrett/Cinderbound-Releases/releases/tag/alpha-0.3.2) · 26 December 2026
 
 > **Code-only update (~5.0 MiB):** Media packs are unchanged from **Alpha 0.3.0**. Existing Alpha 0.3.0 / 0.3.1 players open silently with zero additional media download; fresh installs download the compact `213.19 MiB` WebP media pack set automatically via Snowfall.
